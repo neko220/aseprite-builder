@@ -1,4 +1,4 @@
-﻿name: Build Aseprite
+﻿name: Build windows Aseprite
 on:
   workflow_dispatch:
 
